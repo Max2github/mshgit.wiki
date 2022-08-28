@@ -1,6 +1,7 @@
 # Welcome to the msh wiki!
 ## About the msh language:
-msh can have many commands. However since the commit from [27 August 2022 8b8bc775071da8f0244849c99113a8ba0cda9e63](https://github.com/Max2github/mshgit/commit/8b8bc775071da8f0244849c99113a8ba0cda9e63), the commands are not in the sourcecode by default, but must be added manually before compiling. Commands and variables are always called by their name + "()" at the end. Variables can be set with the def command, or equals sign ("=").  
+msh can have many commands. However since the commit from [27 August 2022 8b8bc775071da8f0244849c99113a8ba0cda9e63](https://github.com/Max2github/mshgit/commit/8b8bc775071da8f0244849c99113a8ba0cda9e63), the commands are not in the sourcecode by default, but must be added manually before compiling.  
+Commands and variables are always called by their name + "()" at the end. Variables can be set with the def command, or equals sign ("=").  
 Here some examples:
 
 This will display ">> Hello World!". The def command saves whatever is on the right side of the colum (":"), be it code, or just some values.
