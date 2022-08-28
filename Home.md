@@ -31,7 +31,7 @@ Example:
 result:
 
     new message: Hello World
-    >> x()
+    >> 4
 
 ## To add a package
 Download the [packages repo](https://github.com/Max2github/msh-packages/) code (or just the package you want). If the packages repo is next to the mshgit repo code on your desktop (the folders are in the same parent folder):
