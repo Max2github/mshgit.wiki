@@ -64,4 +64,4 @@ Got to the mshgit folder and type the following command:
 Finished :).
 
 # Visual Studio
-Build the `devel` project (don't forget the all.o file), set the commandline arguments in in the project properties under `Debug` and run it.
+Build the `devel` project (don't forget the all.o file), set the commandline arguments in in the project properties under `Debug` and run it. Also see [Building on Windows - Using Visual Studio](https://github.com/Max2github/mshgit/wiki/Building-on-Windows#visual-studio)
