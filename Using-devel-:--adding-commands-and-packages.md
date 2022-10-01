@@ -40,3 +40,4 @@ Got to the mshgit folder and type the following command:
 Finished :).
 
 # Visual Studio
+Build the devel project, set the commandline arguments in in the project properties under `Debug` and run it.
