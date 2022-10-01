@@ -16,10 +16,10 @@ This list is empty for now - there are none.
 - `package <filepath>` : Adds a package to the msh interpreter. `<filepath>` must be the path to the folder of the package (without a `/` or `\` at the end!!).
 
 ## To use devel
-- Either type
+Either type
 
     make develop
-    devel <commandline arguments>
+    ./devel <commandline arguments>
 
 or use devel over the Makefile (see below).
 
