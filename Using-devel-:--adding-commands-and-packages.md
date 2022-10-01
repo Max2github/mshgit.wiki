@@ -13,7 +13,7 @@ This list is empty for now - there are none.
 
 ### The "true" argument(s)
 - `add msh_command_<type>_<name>` : Adds the command named `msh_command_<type>_<name>` to the msh interpreter.
-- `package <filepath>` : Adds a package to the msh interpreter. `<filepath>` must be the path to the folder of the package (without a '/' or '\' at the end!!).
+- `package <filepath>` : Adds a package to the msh interpreter. `<filepath>` must be the path to the folder of the package (without a `/` or `\` at the end!!).
 
 ## To use `devel`
 - Either type
