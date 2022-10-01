@@ -26,3 +26,6 @@ You could for example say:
 
 The mshgit.exe with is found in `build\VS\...` can  be moved, copied and/or renamed as you see fit. It does not have any dependecies with the repository anymore, so you can also move it somewhere else and delete the whole source code, to save space.
 If you want to access the executable from anywhere on the commandline, move it to a location you want and makke sure this location is set in the PATH environment variable. Of course you can also just simply move it to the applications folder, which should already be set in the PATH.
+
+## Build using mingw
+This is also good option. I will write later about it.
