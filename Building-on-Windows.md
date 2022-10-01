@@ -1,4 +1,4 @@
-## Using Visual Studio
+## Visual Studio
 ### Needed:
 - Make sure you have Visual Studio with clang-cl / llvm / clang. If you don't have it, modify your Visual Studio installation.
   The msh interpreter cannot be compiled with with Microsofts CL (VLA is needed, which is defined in the C99 standard, microsoft has its own   "standard").
